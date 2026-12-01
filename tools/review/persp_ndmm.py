@@ -1,5 +1,5 @@
 TITLE = 'The evolution of management of newly diagnosed multiple myeloma, 2003–2026'
-UPDATED = 'October 24, 2026'
+UPDATED = 'December 1, 2026'
 TL_CAPTION = 'Timeline of key trials and regulatory milestones'
 
 TAKE = [
@@ -47,9 +47,9 @@ BODY = """
 <p>Staging moved from the International Staging System [[International Staging System (Greipp)]] to the Revised ISS, which added cytogenetics and LDH [[Revised ISS (Palumbo)]], and then to R2-ISS [[R2-ISS (D'Agostino)]]. In 2025, an IMS/IMWG consensus proposed a shared genomic definition of high risk [[IMS/IMWG high-risk consensus (Avet-Loiseau)]]. Response assessment now centers on MRD: in a meta-analysis, MRD negativity was associated with better PFS (HR 0.41) and survival (HR 0.57), and in April 2024 the FDA's advisory committee voted unanimously to support MRD as an accelerated-approval endpoint [[MRD meta-analysis (Munshi)]].</p>
 
 <h3>Where we are now</h3>
-<p>NCCN (version 5.2026) and the 2026 ASCO-Ontario living guideline, summarized here at a high level (regimen-specific NCCN placement not checked), recommend:</p>
+<p>NCCN (version 1.2027, September 2026) and the 2026 ASCO-Ontario living guideline, summarized here at a high level (regimen-specific NCCN placement not checked), recommend:</p>
 <ul>
-<li><b>Transplant-eligible patients:</b> anti-CD38 quadruplet induction (daratumumab-VRd, or isatuximab-VRd where approved), autologous transplant, and lenalidomide maintenance, with daratumumab continued as in PERSEUS; carfilzomib-containing maintenance may be considered in selected high-risk patients.</li>
+<li><b>Transplant-eligible patients:</b> anti-CD38 quadruplet induction (daratumumab-VRd, or isatuximab-VRd where approved; isatuximab-KRd was added in NCCN version 1.2027), autologous transplant, and lenalidomide maintenance, with daratumumab continued as in PERSEUS; carfilzomib-containing maintenance may be considered in selected high-risk patients.</li>
 <li><b>Fit transplant-ineligible or deferred patients:</b> anti-CD38 quadruplets (isatuximab-VRd or daratumumab-VRd).</li>
 <li><b>Older or frail patients:</b> daratumumab-lenalidomide-dexamethasone.</li>
 <li><b>Everyone:</b> staging with R-ISS or R2-ISS, high-risk assessment by genomics, and MRD monitoring at defined time points.</li>
