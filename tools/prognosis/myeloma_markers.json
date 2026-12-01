@@ -1,5 +1,5 @@
 {
- "checked": "November 10, 2026",
+ "checked": "December 1, 2026",
  "note": "Prognostic and predictive markers, including biomarkers, imaging and clinical factors, not yet validated for clinical decisions. Selected from peer-reviewed papers that test the marker in more than one cohort or bring a clearly new approach; single-cohort correlations are not listed.",
  "scope": "This list is shared by the three myeloma topics.",
  "items": [
@@ -56,8 +56,8 @@
    ],
    "cites": {
     "pmid": "41514053",
-    "total": 18,
-    "recent": 18
+    "total": 22,
+    "recent": 21
    }
   },
   {
@@ -112,8 +112,8 @@
    ],
    "cites": {
     "pmid": "38194610",
-    "total": 92,
-    "recent": 80
+    "total": 95,
+    "recent": 78
    }
   },
   {
@@ -138,8 +138,8 @@
    ],
    "cites": {
     "pmid": "32442065",
-    "total": 131,
-    "recent": 40
+    "total": 133,
+    "recent": 36
    }
   },
   {
@@ -216,8 +216,8 @@
    ],
    "cites": {
     "pmid": "39321344",
-    "total": 45,
-    "recent": 45
+    "total": 47,
+    "recent": 47
    }
   },
   {
@@ -242,8 +242,34 @@
    ],
    "cites": {
     "pmid": "37653344",
-    "total": 243,
-    "recent": 177
+    "total": 246,
+    "recent": 169
+   }
+  },
+  {
+   "n": "CHARGE index before bispecific T-cell engagers",
+   "kind": "Prognostic",
+   "type": "Clinical and genomic score (relapsed myeloma)",
+   "ev": "Independent validation",
+   "pub": "J Clin Oncol 2026",
+   "last": "2026-11",
+   "why": "A simple pretreatment score to identify patients likely to progress early on BCMA- or GPRC5D-directed bispecific antibodies, who might be better served by another strategy.",
+   "cohort": "943 treatment courses (577 BCMA-directed bispecific, 366 talquetamab) at 15 US Multiple Myeloma Immunotherapy Consortium centers; 92% triple-class refractory. Validated in an independent multicenter International Myeloma Foundation cohort of 173 patients.",
+   "data": "Six factors: high-risk cytogenetics [del(17p) or ≥2 high-risk abnormalities], ferritin ≥600 ng/mL, hemoglobin <9 g/dL, relapse <18 months from frontline therapy, ECOG ≥2 and prior BCMA-directed therapy. Median PFS 21.8, 7.1 and 1.6 months in low-, intermediate- and high-risk groups (HR 2.0 and 4.8 vs low risk); in the validation cohort, not reached, 7.0 and 3.0 months (HR 2.9 and 4.8).",
+   "adj": "Built from a multivariable Cox model that included cytogenetics; not compared with R-ISS or R2-ISS in the abstract.",
+   "missing": "Retrospective cohorts with short follow-up (median 8.4 months); prospective validation, and evidence that choosing therapy by the score improves outcomes.",
+   "status": "Research use",
+   "next": "Not reported.",
+   "src": [
+    [
+     "Zanwar S, J Clin Oncol 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43024836/"
+    ]
+   ],
+   "cites": {
+    "pmid": "43024836",
+    "total": 0,
+    "recent": 0
    }
   }
  ],

@@ -5,7 +5,7 @@ import re, html, sys
 
 PAGE = 'rrmm-trials.html'
 TITLE = 'The evolution of management of relapsed and refractory multiple myeloma, 2003–2026'
-UPDATED = 'November 1, 2026'
+UPDATED = 'December 1, 2026'
 
 TAKE = [
     'Relapse therapy has moved through four eras: proteasome inhibitor and immunomodulatory backbones, anti-CD38 triplets, new mechanisms with mixed fortunes, and T-cell redirection.',
@@ -54,7 +54,7 @@ BODY = """
 <p>Two further 2026 trials made the same move without a cellular product. In patients already exposed to both an anti-CD38 antibody and lenalidomide, teclistamab alone was compared with PVd or Kd: 18-month PFS was 69.8% vs 26.9% (HR 0.29) and overall survival improved (HR 0.60) at the interim analysis, with grade 3–4 infections in 41.6% vs 29.0% and grade 5 adverse events in 6.5% vs 3.5% [[MajesTEC-9 (Touzeau)]]. The GPRC5D bispecific talquetamab, given with daratumumab with or without pomalidomide, was compared with DPd after at least one line: 24-month PFS was 81.3% and 77.6% vs 51.2% (HR 0.28 and 0.33), with an early overall survival advantage (HR 0.47 and 0.51) and fatal adverse events of 1.8% and 4.0% vs 4.6% [[MonumenTAL-3 (Mina)]]. This was the first phase 3 evidence for a target other than BCMA, and a doublet without pomalidomide performed nearly as well as the triplet.</p>
 
 <h3>Where we are now</h3>
-<p>Current practice, as summarized in the 2026 ASCO-Ontario living guideline and NCCN (version 5.2026, high-level positions only; regimen-specific NCCN placement was not checked for this review), favors a triplet at early relapse using drugs from classes the patient is not refractory to, with T-cell redirecting therapy chosen by principle rather than a fixed sequence. In practical terms, the first questions at relapse are whether the disease is refractory to lenalidomide and whether the patient has received an anti-CD38 antibody.</p>
+<p>Current practice, as summarized in the 2026 ASCO-Ontario living guideline and NCCN (version 1.2027 of September 2026, high-level positions from published summaries only; regimen-specific NCCN placement was not checked directly for this review), favors a triplet at early relapse using drugs from classes the patient is not refractory to, with T-cell redirecting therapy chosen by principle rather than a fixed sequence. In practical terms, the first questions at relapse are whether the disease is refractory to lenalidomide and whether the patient has received an anti-CD38 antibody.</p>
 <ul>
 <li><b>Lenalidomide-sensitive, anti-CD38-naive:</b> anti-CD38 triplets remain effective options [[POLLUX (Dimopoulos)]] [[CASTOR (Palumbo)]].</li>
 <li><b>Lenalidomide-refractory at first relapse:</b> options now include ciltacabtagene autoleucel for eligible patients [[CARTITUDE-4 (San-Miguel)]], teclistamab-daratumumab [[MajesTEC-3 (Costa)]], anti-CD38 combinations with carfilzomib or pomalidomide when the patient is anti-CD38-naive [[CANDOR (Dimopoulos)]] [[APOLLO (Dimopoulos)]], and belantamab combinations [[DREAMM-7 (Hungria)]] [[DREAMM-8 (Dimopoulos)]]. Talquetamab-daratumumab, with or without pomalidomide, is a further option where approved (European decision pending in late 2026; US status not confirmed for this review) [[MonumenTAL-3 (Mina)]].</li>

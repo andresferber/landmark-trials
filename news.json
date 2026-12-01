@@ -2,6 +2,12 @@
  "items": [
   {
    "date": "2026-12-01",
+   "key": "rrmm",
+   "slug": "magnetismm-3-lesokhin",
+   "text": "Relapsed myeloma: MagnetisMM-3 long-term follow-up (45.8 months) of elranatamab, median PFS 17.2 and OS 24.6 months with most responders keeping their response on monthly dosing; NCCN version 1.2027 placements and the FDA's November 2026 IMiD REMS changes added."
+  },
+  {
+   "date": "2026-12-01",
    "key": "ndmm",
    "slug": "forte-gay",
    "text": "FORTE long-term follow-up (99 months): KRd with transplant extended PFS over 12 cycles of KRd and over KCd with transplant, and improved overall survival over KCd with transplant; carfilzomib-lenalidomide maintenance improved PFS but not overall survival."
@@ -25,11 +31,6 @@
    "date": "2026-11-12",
    "key": "richter",
    "text": "New topic: Richter transformation, first-line and relapsed disease together: 45 studies on risk, biology and diagnosis, chemoimmunotherapy and transplantation, BTK, BCL2 and checkpoint inhibitors, bispecific antibodies and CAR T cells, and the Hodgkin variant, with a Perspective, trials to watch and new drugs to watch."
-  },
-  {
-   "date": "2026-11-12",
-   "key": "cllr",
-   "text": "New topic: relapsed/refractory chronic lymphocytic leukemia, 26 studies from chemoimmunotherapy to BTK inhibitors and their head-to-head trials, venetoclax-based therapy, PI3K inhibitors and treatment after both drug classes, with a Perspective, trials to watch and new drugs to watch."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "checked": "October 24, 2026",
+ "checked": "December 1, 2026",
  "note": "Agents with a new mechanism, target or modality that are not yet approved for myeloma, selected from peer-reviewed early-phase trials and major meetings. Early response rates often fall with more patients and longer follow-up; meeting data are not peer-reviewed.",
  "items": [
   {
@@ -107,7 +107,7 @@
    "why": "A synthetic binder with a faster off-rate, designed to keep efficacy while lowering cytokine release and neurotoxicity.",
    "data": "38 patients after ≥3 lines: ORR 100%, complete response 79%. Median PFS 30.2 months; 36-month overall survival 65% (median follow-up 38.1 months).",
    "safety": "At the recommended dose, cytokine release syndrome 94%, all grade 1–2; ICANS 16% grade 1–2 and 1 grade 3; no delayed neurotoxicity.",
-   "next": "Phase 3 iMMagine-3 vs standard regimens (active, not recruiting).",
+   "next": "Phase 3 iMMagine-3 vs standard regimens (active, not recruiting). A US biologics license application is under FDA review, with a reported target action date of December 23, 2026 (verify).",
    "src": [
     [
      "Frigault MJ, N Engl J Med 2026",
