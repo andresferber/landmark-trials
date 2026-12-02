@@ -241,7 +241,7 @@ Add a "Worth a look (not added)" section whenever you found papers or trials tha
 phase 2 trial in another journal, a large secondary analysis, an influential single-center series or a
 strong meeting abstract. For each give the citation with its PubMed (or registry) link, one line on why
 it is interesting, and which rule it misses, and say he can reply "include <name>" to add it. Do not add
-these yourself. If none, leave the section out. List sources as markdown links. If "PDFs needed" is not empty,
+these yourself. (Andres confirmed Dec 1, 2026: he wants to review them first; add them only after he replies.) If none, leave the section out. List sources as markdown links. If "PDFs needed" is not empty,
 end with that section (short citation, PubMed link, what is missing) and say he can attach the PDFs in
 a reply to this message.
 
