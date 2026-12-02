@@ -65,13 +65,13 @@
    "kind": "Prognostic",
    "type": "MRD technique",
    "ev": "Independent validation",
-   "pub": "Blood 2024 (two studies)",
-   "last": "2024-12",
+   "pub": "Blood 2024 (two studies); J Clin Oncol 2026",
+   "last": "2026-05",
    "why": "Detects the monoclonal protein in serum far below the limit of immunofixation, offering a blood test for residual disease instead of repeated marrow biopsies.",
-   "cohort": "GEM2012MENOS65 and GEM2014MAIN trials, paired with bone marrow next-generation flow (Puig); 138 patients in the ATLAS maintenance trial, paired with marrow NGS and flow (Kubicki).",
-   "data": "Puig: serum mass spectrometry and marrow flow MRD had similar prognostic value at single time points and over time; reappearance of the protein by mass spectrometry signalled imminent progression. Kubicki: agreement with marrow MRD at 10⁻⁵ was 70% (NGS) and 67% (flow); the PFS difference reached significance after 18 cycles post-transplant, and negativity in both blood and marrow was better than in one alone.",
-   "adj": "Not reported in abstract.",
-   "missing": "Standard assay and thresholds; best timing (agreement with marrow was lowest early after transplant); prospective use to guide treatment.",
+   "cohort": "GEM2012MENOS65 and GEM2014MAIN trials, paired with bone marrow next-generation flow (Puig); 138 patients in the ATLAS maintenance trial, paired with marrow NGS and flow (Kubicki). 617 patients (3,301 serum samples) in the phase 3 GMMG-HD7 trial, MALDI-TOF mass spectrometry paired with marrow MRD (Jin).",
+   "data": "Puig: serum mass spectrometry and marrow flow MRD had similar prognostic value at single time points and over time; reappearance of the protein by mass spectrometry signalled imminent progression. Kubicki: agreement with marrow MRD at 10⁻⁵ was 70% (NGS) and 67% (flow); the PFS difference reached significance after 18 cycles post-transplant, and negativity in both blood and marrow was better than in one alone. Jin: mass-spectrometry negativity was associated with longer PFS at each time point, most strongly later (after 12 months of maintenance, HR 0.25, 95% CI 0.15–0.43; adjusted P < .001); patients positive in both blood and marrow did worst, while the other combinations did comparably well; agreement with marrow MRD rose over time, with early discordance attributed to IgG recycling.",
+   "adj": "Puig and Kubicki: not reported in abstract. Jin: adjusted P value reported; covariates not listed in the abstract.",
+   "missing": "Standard assay and thresholds; best timing (agreement with marrow is lowest early in treatment); prospective use to guide treatment.",
    "status": "Not standard of care",
    "next": "Not reported.",
    "src": [
@@ -82,6 +82,10 @@
     [
      "Kubicki T, Blood 2024",
      "https://pubmed.ncbi.nlm.nih.gov/38713888/"
+    ],
+    [
+     "Jin JX, J Clin Oncol 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/42166704/"
     ]
    ],
    "cites": {

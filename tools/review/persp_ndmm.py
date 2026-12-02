@@ -54,6 +54,7 @@ BODY = """
 <li><b>Older or frail patients:</b> daratumumab-lenalidomide-dexamethasone.</li>
 <li><b>Everyone:</b> staging with R-ISS or R2-ISS, high-risk assessment by genomics, and MRD monitoring at defined time points.</li>
 </ul>
+<p>The 2026 <a href="https://pubmed.ncbi.nlm.nih.gov/42888080/" target="_blank" rel="noopener">IFM first-line recommendations (Perrot, Clin Lymphoma Myeloma Leuk 2026)</a> take a similar line. For transplant-eligible patients they name daratumumab-VRd and isatuximab-VRd (from PERSEUS and GMMG-HD7) as reference induction, followed by transplant, optional consolidation and daratumumab-lenalidomide maintenance. For transplant-ineligible patients, daratumumab-lenalidomide-dexamethasone (MAIA) remains the backbone, with bortezomib added for fit patients and dexamethasone omitted for frail patients (IFM2017-03).</p>
 
 <h3>Open questions</h3>
 <ul>

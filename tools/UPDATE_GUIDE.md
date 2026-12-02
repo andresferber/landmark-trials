@@ -20,6 +20,8 @@ All data is in the main `<script>`:
   Optional `rel` related papers [[pmid, byline, one-line summary]] (Andres, Nov 1, 2026; flr pilot): non-trial
   studies (real-world series, indirect comparisons, regional subgroups) that Andres asked to include, linked on
   the card of the trial they inform and shown as "Related papers" in Reception; figures checked against the paper.
+  On ndmm (Andres, Dec 1, 2026) the PERSEUS and CEPHEUS cards carry the sponsor PFS extrapolation (Sonneveld, J Clin Oncol 2026)
+  as a related paper, labelled as a model, not observed data; the ndmm Perspective cites the IFM 2026 first-line recommendations.
   Also on rrmm (Andres, Dec 1, 2026): pooled, indirect-comparison and safety papers on MagnetisMM-3, MajesTEC-3,
   CARTITUDE-1 and CARTITUDE-4. Guideline rows on rrmm also cite the SITC myeloma immunotherapy guideline v2.0 (2026).
   (The MCL page keeps the same information in separate objects M, P, EXTRA, CITE, V, X, R.
