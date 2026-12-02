@@ -131,7 +131,9 @@ All data is in the main `<script>`:
     validated and recognized in a consensus or guideline, or measurable with standard tests (propose
     it in the summary; Andres decides); moves to `failed` (with reason and date; removed after 2
     years) when an independent study fails to confirm it; when no new validation study has appeared
-    for 24 months, propose removal in the summary. Removed markers go to `retired`
+    for 24 months, propose removal in the summary. Andres decided on Dec 1, 2026 to keep the PCL-like transcriptomic classifier and
+    the smoldering myeloma genomic predictors despite no new validation for over 24 months: do not propose them for removal again
+    unless he asks; keep updating their citation counts. Removed markers go to `retired`
     `[{n, pmid, removed}]` (not shown); in the first update run each October, re-run the
     citing-paper check on `retired` and list any revival under "Worth a look (not added)".
   - Build: after tools/mechs/install_mechtab.py, run tools/prognosis/<key>_entries.py (topic data)
