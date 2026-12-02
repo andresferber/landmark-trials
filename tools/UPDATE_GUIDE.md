@@ -20,6 +20,8 @@ All data is in the main `<script>`:
   Optional `rel` related papers [[pmid, byline, one-line summary]] (Andres, Nov 1, 2026; flr pilot): non-trial
   studies (real-world series, indirect comparisons, regional subgroups) that Andres asked to include, linked on
   the card of the trial they inform and shown as "Related papers" in Reception; figures checked against the paper.
+  Also on rrmm (Andres, Dec 1, 2026): pooled, indirect-comparison and safety papers on MagnetisMM-3, MajesTEC-3,
+  CARTITUDE-1 and CARTITUDE-4. Guideline rows on rrmm also cite the SITC myeloma immunotherapy guideline v2.0 (2026).
   (The MCL page keeps the same information in separate objects M, P, EXTRA, CITE, V, X, R.
   V and CITE are applied on top of T, and the card displays them: to change what a reader sees
   on the MCL page, edit V or CITE, not T. If a trial has both, keep them consistent.)

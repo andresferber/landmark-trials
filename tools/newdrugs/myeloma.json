@@ -164,6 +164,60 @@
      "https://clinicaltrials.gov/study/NCT07772024"
     ]
    ]
+  },
+  {
+   "n": "TriPRIL (APRIL-based CAR-T)",
+   "mod": "Autologous CAR-T (natural ligand)",
+   "tgt": "BCMA and TACI (engineered trimeric APRIL)",
+   "ev": "Peer-reviewed phase 1 (15 patients)",
+   "pub": "Lancet 2026",
+   "why": "Uses the natural ligand APRIL to target two myeloma receptors, BCMA and TACI, with one CAR, designed to counter BCMA loss, a known cause of relapse after BCMA CAR-T.",
+   "data": "16 enrolled, 15 infused (60% after BCMA CAR-T, 27% after a BCMA or GPRC5D bispecific); no dose-limiting toxicity at 1.0 or 3.0 × 10⁸ cells; recommended phase 2 dose 3.0 × 10⁸. Response rates not reported in abstract.",
+   "safety": "CRS 87%, grade 1–2 only; ICANS grade 2 in 1 and an IEC-HS-like syndrome grade 2 in 1, both resolved with corticosteroids; infections 40% (grade 3 in 1); no treatment-related deaths.",
+   "next": "Phase 1 (NCT05020444), fully accrued and ongoing; phase 2 not yet reported.",
+   "src": [
+    [
+     "Puliafito BR, Lancet 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43044617/"
+    ],
+    [
+     "Gyau BB, Lancet 2026 (comment)",
+     "https://pubmed.ncbi.nlm.nih.gov/43044616/"
+    ],
+    [
+     "NCT05020444",
+     "https://clinicaltrials.gov/study/NCT05020444"
+    ]
+   ]
+  },
+  {
+   "n": "Etentamig",
+   "mod": "Bispecific antibody",
+   "tgt": "BCMA × CD3 (low-affinity CD3 arm, bivalent BCMA binding)",
+   "ev": "Peer-reviewed phase 1 (pooled)",
+   "pub": "Blood 2026",
+   "why": "Not a new target, but a different design: a low-affinity CD3 arm intended to reduce CRS and infections, and monthly dosing after a single step-up dose.",
+   "data": "146 triple-class-exposed patients (median 4 prior lines), 60 mg every 4 weeks or 40 mg every 3 weeks: ORR 66%, ≥VGPR 54%; median DOR and PFS not reached at 13 months' median follow-up.",
+   "safety": "Grade 3–4 neutropenia 38% and infection 23%. Phase 1b with one step-up dose and modified dexamethasone premedication (23 patients): CRS 30% (grade 1 26%, grade 2 4%).",
+   "next": "Phase 3 CERVINO vs standard therapy (NCT06158841, active, not recruiting); a US biologics license application was reported in October 2026 (verify).",
+   "src": [
+    [
+     "Baljevic M, Blood 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43038173/"
+    ],
+    [
+     "NCT03933735",
+     "https://clinicaltrials.gov/study/NCT03933735"
+    ],
+    [
+     "NCT05650632",
+     "https://clinicaltrials.gov/study/NCT05650632"
+    ],
+    [
+     "NCT06158841",
+     "https://clinicaltrials.gov/study/NCT06158841"
+    ]
+   ]
   }
  ],
  "grad": [
