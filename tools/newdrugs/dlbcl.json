@@ -1,4 +1,4 @@
-{"checked": "November 10, 2026",
+{"checked": "December 4, 2026",
  "note": "Agents with a new mechanism, target or modality that are not yet approved for this disease, selected from peer-reviewed early-phase trials and major meetings. Early response rates often fall with more patients and longer follow-up; meeting data are not peer-reviewed.",
  "scope": "This list is shared by the two diffuse large B-cell lymphoma topics.",
  "items": [
@@ -7,8 +7,8 @@
    "why": "One CAR that recognizes two antigens, to limit CD19-negative escape, made as a fresh (non-cryopreserved) product with a short vein-to-vein time, and tested against chemoimmunotherapy in older, transplant-ineligible patients.",
    "data": "DALY 2-EU: 160 transplant-ineligible patients in second line (median age 74), randomized to zamtocabtagene autoleucel or R-GemOx. Median event-free survival 6.21 vs 2.53 months (HR 0.39, 95% CI 0.27–0.58); median vein-to-vein time 15 days; median follow-up 17.0 months.",
    "safety": "Grade 3 or higher adverse events 83% vs 86%; serious cytokine release syndrome 8% and serious ICANS 5%; 2 treatment-related deaths (3%) with the CAR-T, from cytokine release syndrome and haemophagocytic lymphohistiocytosis.",
-   "next": "Regulatory plans and any phase 3 trial were not checked.",
-   "src": [["Borchmann P, Lancet Oncol 2026", "https://pubmed.ncbi.nlm.nih.gov/42933440/"], ["NCT04844866", "https://clinicaltrials.gov/study/NCT04844866"]]},
+   "next": "Marketing authorisation application under evaluation by the EMA for adults with large B-cell lymphoma (Day 120 list of questions on the CAT agenda, July 2026); no phase 3 trial registered on ClinicalTrials.gov (checked December 4, 2026).",
+   "src": [["Borchmann P, Lancet Oncol 2026", "https://pubmed.ncbi.nlm.nih.gov/42933440/"], ["NCT04844866", "https://clinicaltrials.gov/study/NCT04844866"], ["EMA CAT agenda, July 15-17, 2026", "https://www.ema.europa.eu/en/documents/agenda/agenda-cat-meeting-15-17-july-2026_en.pdf"]]},
   {"n": "Golcadomide", "mod": "Oral small molecule (cereblon modulator)", "tgt": "Cereblon E3 ligase modulator (Ikaros/Aiolos degrader)",
    "ev": "Phase 1b, meeting data (not yet peer-reviewed)", "pub": "SOHO 2024",
    "why": "A next-generation cereblon modulator designed for lymphoma, with deeper degradation of Ikaros and Aiolos than lenalidomide in preclinical models; given for 7 days of each R-CHOP cycle in first line.",
