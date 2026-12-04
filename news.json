@@ -1,37 +1,37 @@
 {
-  "items": [
-    {
-      "date": "2026-12-04",
-      "key": "cllu",
-      "slug": "tailor-ghia",
-      "text": "Untreated CLL: TAILOR added (lower-dose ibrutinib within fixed-duration ibrutinib-venetoclax)."
-    },
-    {
-      "date": "2026-12-01",
-      "key": "rrmm",
-      "slug": "magnetismm-3-lesokhin",
-      "text": "Relapsed myeloma: MagnetisMM-3 long-term follow-up (45.8 months) of elranatamab, median PFS 17.2 and OS 24.6 months with most responders keeping their response on monthly dosing; NCCN version 1.2027 placements and the FDA's November 2026 IMiD REMS changes added."
-    },
-    {
-      "date": "2026-12-01",
-      "key": "ndmm",
-      "slug": "forte-gay",
-      "text": "FORTE long-term follow-up (99 months): KRd with transplant extended PFS over 12 cycles of KRd and over KCd with transplant, and improved overall survival over KCd with transplant; carfilzomib-lenalidomide maintenance improved PFS but not overall survival."
-    },
-    {
-      "date": "2026-11-15",
-      "key": "al",
-      "text": "New topic: AL amyloidosis, in the myeloma group: 48 studies on how to prove the amyloid is AL and not ATTR or a hereditary type, cardiac staging and response criteria, first-line therapy and transplantation, relapsed disease and fibril-directed antibodies, with a Perspective, a Prognosis tab, trials to watch and new drugs to watch."
-    },
-    {
-      "date": "2026-11-14",
-      "key": "mzl",
-      "text": "New disease: marginal zone lymphomas, with gastric MALT, non-gastric MALT, nodal and splenic disease kept apart and the trials that enrolled several subtypes grouped separately: 65 studies on antibiotics and antivirals, radiotherapy, rituximab and chemoimmunotherapy, BTK inhibitors, lenalidomide, PI3K inhibitors and CAR T cells, with trials to watch and new drugs to watch."
-    },
-    {
-      "date": "2026-11-14",
-      "key": "wm",
-      "text": "New topic: Waldenström macroglobulinemia and lymphoplasmacytic lymphoma, untreated and relapsed disease together: 38 studies on BTK inhibitors and venetoclax, rituximab and chemoimmunotherapy, proteasome inhibitor regimens, and the definition, risk scores and MYD88 and CXCR4 genotypes, with trials to watch and new drugs to watch."
-    }
-  ]
+ "items": [
+  {
+   "date": "2026-12-04",
+   "key": "cllu",
+   "slug": "tailor-ghia",
+   "text": "Untreated CLL: TAILOR added (lower-dose ibrutinib within fixed-duration ibrutinib-venetoclax)."
+  },
+  {
+   "date": "2026-12-01",
+   "key": "rrmm",
+   "slug": "magnetismm-3-lesokhin",
+   "text": "Relapsed myeloma: MagnetisMM-3 long-term follow-up (45.8 months) of elranatamab, median PFS 17.2 and OS 24.6 months with most responders keeping their response on monthly dosing; NCCN version 1.2027 placements and the FDA's November 2026 IMiD REMS changes added."
+  },
+  {
+   "date": "2026-12-01",
+   "key": "ndmm",
+   "slug": "forte-gay",
+   "text": "FORTE long-term follow-up (99 months): KRd with transplant extended PFS over 12 cycles of KRd and over KCd with transplant, and improved overall survival over KCd with transplant; carfilzomib-lenalidomide maintenance improved PFS but not overall survival."
+  },
+  {
+   "date": "2026-11-15",
+   "key": "al",
+   "text": "New topic: AL amyloidosis, in the myeloma group: 48 studies on how to prove the amyloid is AL and not ATTR or a hereditary type, cardiac staging and response criteria, first-line therapy and transplantation, relapsed disease and fibril-directed antibodies, with a Perspective, a Prognosis tab, trials to watch and new drugs to watch."
+  },
+  {
+   "date": "2026-11-14",
+   "key": "mzl",
+   "text": "New disease: marginal zone lymphomas, with gastric MALT, non-gastric MALT, nodal and splenic disease kept apart and the trials that enrolled several subtypes grouped separately: 65 studies on antibiotics and antivirals, radiotherapy, rituximab and chemoimmunotherapy, BTK inhibitors, lenalidomide, PI3K inhibitors and CAR T cells, with trials to watch and new drugs to watch."
+  },
+  {
+   "date": "2026-11-14",
+   "key": "wm",
+   "text": "New topic: Waldenström macroglobulinemia and lymphoplasmacytic lymphoma, untreated and relapsed disease together: 38 studies on BTK inhibitors and venetoclax, rituximab and chemoimmunotherapy, proteasome inhibitor regimens, and the definition, risk scores and MYD88 and CXCR4 genotypes, with trials to watch and new drugs to watch."
+  }
+ ]
 }
