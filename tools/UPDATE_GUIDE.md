@@ -191,6 +191,11 @@ All data is in the main `<script>`:
   phase 2 bar. Keep the list to about 6-12 items. Update `WATCH.note` with the check date.
   If ClinicalTrials.gov cannot be reached, leave `WATCH` unchanged and say so.
 
+- AL amyloidosis (Andres, Dec 5, 2026): the Diagnosis category holds the ISA Nomenclature Committee report ("ISA amyloid
+  nomenclature (Buxbaum)", Amyloid 2026), cited in the Perspective's typing paragraph. A new version appears every two years
+  (December issue of Amyloid, after the ISA meeting; next expected 2028): replace the card's citation, PMID and figures with the
+  new report (one card, not a second one) and update the Perspective sentence.
+
 How to search PubMed: curl to `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/`
 (esearch.fcgi, efetch.fcgi, esummary.fcgi, elink.fcgi; about 0.4 s between calls).
 efetch XML includes CommentsCorrections and DataBank registry numbers; esummary articleids give DOI
