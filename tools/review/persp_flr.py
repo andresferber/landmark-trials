@@ -23,7 +23,8 @@ TIMELINE = [
     ('2022', 'Tisagenlecleucel and mosunetuzumab approved; idelalisib FL indication and umbralisib withdrawn', 'old'),
     ('2023', 'Copanlisib withdrawn: no PI3K inhibitor left for FL in the US', 'p2'),
     ('2024', 'Zanubrutinib-obinutuzumab, lisocabtagene maraleucel and epcoritamab approved; odronextamab approved in the EU', 'rr'),
-    ('2025', 'Tafasitamab with lenalidomide-rituximab (inMIND); epcoritamab with lenalidomide-rituximab (EPCORE FL-1)', 'old'),
+    ('2025', 'FDA approves tafasitamab with lenalidomide-rituximab (inMIND, June) and epcoritamab with lenalidomide-rituximab (EPCORE FL-1, November); subcutaneous mosunetuzumab approved (December)', 'old'),
+    ('2026', 'Full phase 3 reports of inMIND and EPCORE FL-1 (Lancet); anchored indirect comparison of the two; EHA guideline prioritizes chemotherapy-free options at relapse', 'p2'),
 ]
 
 BODY = """

@@ -25,6 +25,8 @@ TIMELINE = [
     ('2021', 'FDA approves zanubrutinib', 'young'),
     ('2022', 'Fixed-duration venetoclax after previous treatment', 'young'),
     ('2023', 'Bortezomib added to DRC: faster responses, no significant PFS gain (ECWM-1)', 'p2'),
+    ('2024', 'Fixed-duration ibrutinib-venetoclax in untreated disease; stopped early for ventricular arrhythmias (Castillo)', 'p2'),
+    ('2025', 'Time-limited zanubrutinib-ixazomib-dexamethasone in untreated disease (ZID); pooled analysis of ibrutinib with and without rituximab', 'p2'),
     ('2026', 'Pirtobrutinib after a covalent BTK inhibitor (BRUIN); acalabrutinib at five years', 'young'),
 ]
 

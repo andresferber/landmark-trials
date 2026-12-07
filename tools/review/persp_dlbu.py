@@ -22,8 +22,7 @@ TIMELINE = [
     ('2019', 'Four cycles for favourable limited stage (FLYER); DA-EPOCH-R no better than R-CHOP; ibrutinib and bortezomib add-on trials negative', 'old'),
     ('2021', 'Lenalidomide add-on negative in phase 3 (ROBUST) but improves PFS in randomized phase 2 (E1412)', 'p2'),
     ('2022', 'Pola-R-CHP improves PFS (POLARIX); first-line CAR-T tested in high-risk disease (ZUMA-12)', 'p2'),
-    ('2023', 'FDA approves polatuzumab vedotin with R-CHP for untreated DLBCL', 'p2'),
-    ('2023', 'Phase 2: drug chosen by genetic subtype added to R-CHOP (GUIDANCE-01); rituximab, lenalidomide and ibrutinib before chemotherapy (Smart Start)', 'p2'),
+    ('2023', 'FDA approves polatuzumab vedotin with R-CHP for untreated DLBCL; phase 2 trials of a drug chosen by genetic subtype added to R-CHOP (GUIDANCE-01) and of rituximab, lenalidomide and ibrutinib before chemotherapy (Smart Start)', 'p2'),
     ('2026', 'Tafasitamab-lenalidomide with R-CHOP improves PFS (frontMIND); PET-adapted 4 cycles in low-risk disease (LNH2009-1B)', 'p2'),
 ]
 
