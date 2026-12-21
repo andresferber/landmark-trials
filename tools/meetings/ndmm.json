@@ -1,0 +1,89 @@
+{
+ "note": "Selected abstracts from major meetings that matter for this topic: plenary and late-breaking abstracts, oral presentations, phase 3 or registrational phase 2 results, and new results of trials already on this page. Figures are from the submitted abstract (or the meeting's own press release when noted); the data presented at the meeting may differ. Not peer-reviewed: these are not trial cards and do not change the trial list.",
+ "rules": "How this list is kept: items are chosen after each major meeting (ASH, ASCO, EHA, IMS, ESMO) from the meeting's own abstracts and program, never from company press releases. Abstracts published as full papers at the same time go straight to the trial list. When a full paper appears later, the item links to its card and is marked \"Published\"; items with no paper after about two years are removed.",
+ "checked": "December 21, 2026",
+ "meetings": [
+  {
+   "m": "ASH 2026",
+   "key": "ash2026",
+   "when": "68th ASH Annual Meeting · New Orleans, December 12–15, 2026 · abstracts in Blood 2026;148(Suppl 1)",
+   "items": [
+    {
+     "n": "PERSEUS, long-term (Sonneveld)",
+     "abs": "Abstract 111 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688050",
+     "ph": "Phase 3",
+     "d": "NCT03710603. 709 transplant-eligible patients randomized to D-VRd with daratumumab-lenalidomide maintenance (355) or VRd with lenalidomide (354). Median follow-up 81.3 months.",
+     "r": "PFS HR 0.35 (95% CI 0.26–0.46); 6-year PFS 81.1% vs 56.1%. OS HR 0.57 (p=0.0014). Overall MRD negativity at 10⁻⁵ 77.2% vs 50.3%. 236 of 322 patients (73.3%) stopped daratumumab by the MRD rule; 4.2% of them progressed and 12.3% restarted it.",
+     "tox": "No new safety signals with about 2.8 more years of follow-up (no rates given in the abstract).",
+     "why": "First overall-survival signal for an anti-CD38 quadruplet before transplant, and prospective data on stopping maintenance in sustained MRD negativity.",
+     "card": [
+      "perseus-sonneveld",
+      "PERSEUS (Sonneveld) card"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "BENEFIT, 48 months (Leleu)",
+     "abs": "Abstract 109 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688051",
+     "ph": "Phase 3",
+     "d": "NCT04751877. Transplant-ineligible patients randomized to isatuximab-VRd or isatuximab-Rd (number per arm not stated in the abstract). Median follow-up 48.9 months.",
+     "r": "48-month PFS 74% vs 65.7%; restricted mean survival time difference 1.9 months (−1.6 to 5.4; p=0.29). Deaths 21 vs 20. 18-month MRD negativity at 10⁻⁵ 53% vs 26% (OR 3.16).",
+     "why": "The MRD gain from adding bortezomib has not yet become a significant PFS gain at 4 years, which matters for older patients at risk of neuropathy.",
+     "card": [
+      "imroz-facon",
+      "Related: IMROZ card (isatuximab-VRd, transplant-ineligible)"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "IsKia, sustained MRD (Gay)",
+     "abs": "Abstract 627 · oral, session 656",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685869",
+     "ph": "Phase 3",
+     "d": "NCT04483739. Isatuximab-KRd vs KRd in transplant-eligible patients under 70 (151 per arm); 2-year sustained MRD analysed in 87 vs 105 patients. Median follow-up 57 months.",
+     "r": "2-year sustained MRD negativity (10⁻⁵, flow) about 87% vs 69% (OR 3.17; 95% CI 1.49–6.77). OR 5.93 in high-risk and 8.93 in R2-ISS III–IV disease. PFS not reported in the abstract.",
+     "why": "Shows whether the deeper MRD responses of the isatuximab quadruplet last; PFS is still awaited.",
+     "card": [
+      "emn24-iskia-gay",
+      "EMN24 IsKia (Gay) card"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "MajesTEC-5, ramantamig arm (Raab)",
+     "abs": "Abstract 110 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688049",
+     "ph": "Phase 2",
+     "d": "NCT05695508 (GMMG-HD10/DSMM XX). 21 transplant-eligible patients given ramantamig (BCMA×GPRC5D×CD3 trispecific antibody) with daratumumab and lenalidomide as induction. Median follow-up 9.6 months.",
+     "r": "CR 90.5% (19/21); all patients MRD-negative (10⁻⁵) after 6 cycles. All alive and on treatment. (Figures from ASH's press release.)",
+     "tox": "CRS 81% (17/21), grade 1–2 and only in cycle 1; no ICANS.",
+     "why": "First trispecific antibody in first-line therapy; very early, safety was the primary endpoint.",
+     "card": [
+      "gmmg-hd10-dsmm-xx-raab",
+      "Related: GMMG-HD10/DSMM XX card (teclistamab cohorts of the same trial)"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "REMNANT, weekly vs twice-weekly bortezomib (Hamnvik)",
+     "abs": "Abstract 113 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=693938",
+     "ph": "Phase 2/3 (sub-analysis)",
+     "d": "Academic multicentre trial; this analysis compares VRd induction and consolidation with twice-weekly (200) or once-weekly (181) bortezomib in transplant-eligible patients (not randomized for schedule).",
+     "r": "MRD-negative CR 34% vs 31.5%; ≥CR 44% vs 42.5%; ≥VGPR 90.5% vs 80.7% (p=0.009); 24-month PFS 80.5% vs 78.2%.",
+     "tox": "Neuropathy any grade 75.5% vs 40.3%; grade 3 5.5% vs 1.1%.",
+     "why": "Supports weekly bortezomib with much less neuropathy and similar depth of response.",
+     "st": "Awaiting full publication",
+     "doi": ""
+    }
+   ]
+  }
+ ],
+ "simul": []
+}

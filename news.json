@@ -1,6 +1,11 @@
 {
  "items": [
   {
+   "date": "2026-12-21",
+   "key": "rrmm",
+   "text": "New \"From the meetings\" tab on the three myeloma topics: selected ASH 2026 abstracts (MonumenTAL-6, MagnetisMM-5, PERSEUS and AQUILA overall survival), labelled as not yet peer-reviewed."
+  },
+  {
    "date": "2026-12-04",
    "key": "cllu",
    "slug": "tailor-ghia",
@@ -27,11 +32,6 @@
    "date": "2026-11-14",
    "key": "mzl",
    "text": "New disease: marginal zone lymphomas, with gastric MALT, non-gastric MALT, nodal and splenic disease kept apart and the trials that enrolled several subtypes grouped separately: 65 studies on antibiotics and antivirals, radiotherapy, rituximab and chemoimmunotherapy, BTK inhibitors, lenalidomide, PI3K inhibitors and CAR T cells, with trials to watch and new drugs to watch."
-  },
-  {
-   "date": "2026-11-14",
-   "key": "wm",
-   "text": "New topic: Waldenström macroglobulinemia and lymphoplasmacytic lymphoma, untreated and relapsed disease together: 38 studies on BTK inhibitors and venetoclax, rituximab and chemoimmunotherapy, proteasome inhibitor regimens, and the definition, risk scores and MYD88 and CXCR4 genotypes, with trials to watch and new drugs to watch."
   }
  ]
 }

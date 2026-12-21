@@ -1,0 +1,83 @@
+{
+ "note": "Selected abstracts from major meetings that matter for this topic: plenary and late-breaking abstracts, oral presentations, phase 3 or registrational phase 2 results, and new results of trials already on this page. Figures are from the submitted abstract (or the meeting's own press release when noted); the data presented at the meeting may differ. Not peer-reviewed: these are not trial cards and do not change the trial list.",
+ "rules": "How this list is kept: items are chosen after each major meeting (ASH, ASCO, EHA, IMS, ESMO) from the meeting's own abstracts and program, never from company press releases. Abstracts published as full papers at the same time go straight to the trial list. When a full paper appears later, the item links to its card and is marked \"Published\"; items with no paper after about two years are removed.",
+ "checked": "December 21, 2026",
+ "meetings": [
+  {
+   "m": "ASH 2026",
+   "key": "ash2026",
+   "when": "68th ASH Annual Meeting · New Orleans, December 12–15, 2026 · abstracts in Blood 2026;148(Suppl 1)",
+   "items": [
+    {
+     "n": "MonumenTAL-6 (Rodríguez-Otero)",
+     "abs": "Abstract 426 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+     "ph": "Phase 3",
+     "d": "NCT06208150. 838 patients after 1–4 lines including lenalidomide and an anti-CD38 antibody, randomized to teclistamab-talquetamab (278), talquetamab-pomalidomide (282) or EPd/PVd (278). Median follow-up 13.4 months.",
+     "r": "PFS HR vs EPd/PVd 0.11 (95% CI 0.08–0.16) for teclistamab-talquetamab and 0.27 (0.20–0.35) for talquetamab-pomalidomide; 12-month PFS 88.6%, 73.1% and 30.4%. OS HR 0.38 (0.23–0.60) and 0.55 (0.36–0.83). ≥CR 65.1%, 55.3% and 4.3%.",
+     "tox": "Grade 3–4 infections 31.7%, 25.4% and 24.8%; CRS 65.3% and 63.9% in the talquetamab arms.",
+     "why": "First phase 3 of a dual bispecific (BCMA plus GPRC5D) regimen, with an early overall-survival signal at first to fourth relapse.",
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "MagnetisMM-5 (Manier)",
+     "abs": "Abstract 424 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=695073",
+     "ph": "Phase 3",
+     "d": "NCT05020236. 727 patients after 1–4 lines (anti-CD38-refractory excluded) randomized to elranatamab, elranatamab-daratumumab or DPd; primary analysis of elranatamab (245) vs DPd (252). Median follow-up 31.6 months.",
+     "r": "Median PFS not reached vs 27.1 months (HR 0.56; 95% CI 0.42–0.74); 36-month PFS 63.5% vs 41.1%. ≥CR 63.7% vs 32.9%; MRD-negative CR 47.3% vs 15.9%. OS immature.",
+     "tox": "Grade ≥3 infections 43.9% vs 41.1%; CRS 72.0% (grade 3 1.3%). The elranatamab-daratumumab arm was not part of this comparison.",
+     "why": "A single-agent BCMA bispecific beats an anti-CD38 triplet at early relapse in anti-CD38-sensitive disease.",
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "EPIC (Puliafito)",
+     "abs": "Abstract 271 · oral, session 655",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684194",
+     "ph": "Phase 2",
+     "d": "NCT06138275. 25 patients given fixed-duration elranatamab a median 3.8 months after idecabtagene vicleucel. Median follow-up 9.8 months.",
+     "r": "CR/sCR 83% (19/23); one progression; 12-month PFS from CAR-T infusion 94.4%. MRD (10⁻⁶): 5 of 11 converted to negative.",
+     "tox": "CRS 44% (grade 2 in 8%), no ICANS; grade 3–4 infections 20%; CMV viremia 24%.",
+     "why": "Tests bispecific consolidation to deepen and lengthen responses after BCMA CAR-T; small and single-arm.",
+     "card": [
+      "cartitude-4-san-miguel",
+      "Related: CARTITUDE-4 card (CAR-T at early relapse)"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    }
+   ]
+  }
+ ],
+ "simul": [
+  {
+   "n": "EXCALIBER-RRMM (Lonial)",
+   "abs": "Abstract 114, oral",
+   "txt": "PFS analysis (median 42.1 vs 19.7 months) published in The Lancet; goes to the existing EXCALIBER-RRMM card.",
+   "src": [
+    "Dimopoulos MA, Lancet 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43179928/"
+   ]
+  },
+  {
+   "n": "MagnetisMM-32 (Landgren)",
+   "abs": "LBA-5, late-breaking",
+   "txt": "Elranatamab vs EPd, PVd or Kd after anti-CD38 therapy (PFS HR 0.41) published in the N Engl J Med; goes to the trial list at the next update.",
+   "src": [
+    "Landgren O, N Engl J Med 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43190629/"
+   ]
+  },
+  {
+   "n": "iMMagine-1 (Freeman)",
+   "abs": "Abstract 273, oral",
+   "txt": "Registrational phase 2 of anitocabtagene autoleucel published in the N Engl J Med; goes to the trial list at the next update.",
+   "src": [
+    "Freeman CL, N Engl J Med 2026",
+    "https://pubmed.ncbi.nlm.nih.gov/43183165/"
+   ]
+  }
+ ]
+}

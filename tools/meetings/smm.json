@@ -1,0 +1,47 @@
+{
+ "note": "Selected abstracts from major meetings that matter for this topic: plenary and late-breaking abstracts, oral presentations, phase 3 or registrational phase 2 results, and new results of trials already on this page. Figures are from the submitted abstract (or the meeting's own press release when noted); the data presented at the meeting may differ. Not peer-reviewed: these are not trial cards and do not change the trial list.",
+ "rules": "How this list is kept: items are chosen after each major meeting (ASH, ASCO, EHA, IMS, ESMO) from the meeting's own abstracts and program, never from company press releases. Abstracts published as full papers at the same time go straight to the trial list. When a full paper appears later, the item links to its card and is marked \"Published\"; items with no paper after about two years are removed.",
+ "checked": "December 21, 2026",
+ "meetings": [
+  {
+   "m": "ASH 2026",
+   "key": "ash2026",
+   "when": "68th ASH Annual Meeting · New Orleans, December 12–15, 2026 · abstracts in Blood 2026;148(Suppl 1)",
+   "items": [
+    {
+     "n": "AQUILA, final overall survival (Rajkumar)",
+     "abs": "Abstract 112 · oral, session 654",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=693937",
+     "ph": "Phase 3",
+     "d": "NCT03301220. 390 patients with high-risk smoldering myeloma randomized to subcutaneous daratumumab (194) or active monitoring (196). Median follow-up 88.8 months.",
+     "r": "OS HR 0.52 (95% CI 0.32–0.87; p=0.0108); 7-year OS 87.8% vs 78.7% (deaths 12.4% vs 20.4%). PFS HR 0.48 (0.36–0.63), median 82.5 vs 34.9 months. Treatment for active myeloma needed in 40.9% vs 59.2%.",
+     "tox": "No new safety signals; second primary malignancies 9.8% vs 11.7%.",
+     "why": "Final analysis, at 7.4 years of median follow-up, confirms that daratumumab improves overall survival in high-risk smoldering myeloma.",
+     "card": [
+      "aquila-dimopoulos",
+      "AQUILA (Dimopoulos) card"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    },
+    {
+     "n": "REVIVE (Landgren)",
+     "abs": "Abstract 260 · oral, session 652",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688712",
+     "ph": "Phase 2",
+     "d": "NCT06100237. Single-centre, two-stage trial of teclistamab plus daratumumab in high-risk smoldering myeloma; 38 enrolled, 24 evaluable for response.",
+     "r": "ORR 100%; ≥CR 54.2% (13/24), all 13 MRD-negative at 10⁻⁵ and 10⁻⁶. No progression to myeloma or deaths at a median follow-up of 13 months.",
+     "tox": "No CRS or ICANS; grade ≥3 events mainly neutropenia (12 events) and infections (4).",
+     "why": "A bispecific-antibody combination aimed at eradication rather than delay; small, single-arm and early.",
+     "card": [
+      "immunoprism-nadeem",
+      "Related: ImmunoPRISM card (teclistamab in high-risk smoldering myeloma)"
+     ],
+     "st": "Awaiting full publication",
+     "doi": ""
+    }
+   ]
+  }
+ ],
+ "simul": []
+}

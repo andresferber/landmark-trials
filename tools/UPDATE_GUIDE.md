@@ -91,7 +91,7 @@ All data is in the main `<script>`:
   wait for Andres's approval. While the block says "Pilot draft, pending review", to_weebly.py
   keeps it off the website.
 - Tabs: every page has Landmark trials | Trials to watch | New drugs to watch, plus a "Send a comment"
-  mailto link (tools/newdrugs/install_tabs.py installs them).
+  mailto link (tools/newdrugs/install_tabs.py installs them). The myeloma topics also have From the meetings (section 16).
 - New drugs to watch (`NEWD`): one list per disease, shared by its topics (myeloma: smm, ndmm, rrmm;
   follicular lymphoma: flu, flr; diffuse large B-cell lymphoma: dlbu, dlbr, master copy tools/newdrugs/dlbcl.json; chronic lymphocytic leukemia: cllu, cllr, master copy tools/newdrugs/cll.json; Richter transformation: richter only, master copy tools/newdrugs/richter.json; mcl). Keep the copies identical when editing. Agents
   with a new mechanism, target or modality not yet approved for the disease (examples Andres gave:
@@ -456,3 +456,28 @@ letters (section 12).
 Values marked "(full paper)" and applied by tools/review/fullpaper_2026_11_16.py (rerunnable): relapsed DLBCL (BELINDA), AL amyloidosis (VITAL, CARES)
 and Waldenström (Treon, ibrutinib in previously treated disease). Keep these values unless a newer paper supersedes them. Treon 2015 and CARES report no
 median follow-up (the cards give treatment duration and the analysis timing instead). No PDFs outstanding for these four.
+
+## 16. From the meetings (myeloma topics smm, ndmm, rrmm; Andres approved Dec 21, 2026)
+A tab after Drug mechanisms, labelled "not yet peer-reviewed", listing selected abstracts from major meetings. Data: `tools/meetings/<key>.json`
+(one file per topic); installer: `python3 tools/meetings/install_meettab.py tools/meetings/<key>.json source/<key>.html` (rerunnable; it also adds the
+CSS, the tab button, the panel, the renderer and one methods-footer sentence). Do not extend it to other topics without Andres's approval.
+- When: an extra pass after each ASH (December), ASCO (late May/June), EHA (June), IMS (September) and ESMO (October) meeting, and at the first
+  scheduled update after a meeting if no extra pass ran. The first run was ASH 2026 (pilot Dec 17, approved Dec 21).
+- Shortlist per topic: 3-8 abstracts that matter for the topic, chosen from signals of the meeting itself: plenary and late-breaking abstracts; oral
+  presentations in the topic's sessions; phase 3 or registrational phase 2 results; new results of trials already on the page (its `T` list and
+  `WATCH`, including overall survival or longer follow-up); the meeting's official highlights. Fewer than 3 is fine when nothing else qualifies (say so).
+- Sources: the meeting's own abstract pages and program (ASH: onlineprogram.hematology.org and the Blood supplement; ASCO, EHA, IMS, ESMO: their abstract
+  sites) and the society's own press releases. Never company press releases, investor news or company "medical connect" pages. News sites may be used only
+  to find abstracts, never as the source of a number. When a figure could only be taken from the society's press release, say so in the item.
+- Item fields: `n` trial name (from the abstract or registry) with first author, `abs` abstract number and session type, `url` abstract page, `doi` (fill
+  in when the abstract is indexed in the journal supplement; ASH 2026 DOIs were not yet indexed on Dec 21, 2026), `ph`, `d` (NCT, design, N, follow-up),
+  `r` key result as stated in the abstract, `tox` safety, `why` one line, `st` status ("Awaiting full publication"), optional `card` [slug, label] for
+  the trial's card or a closely related card on the page. Numbers follow the verification rules of section 3 against the abstract.
+- Published simultaneously: an abstract published as a full paper at the meeting is not an item; list it under `simul` (name, abstract, one line, PubMed
+  link) and handle the paper through the normal update as a card (new entry, or an update of the existing card).
+- Lifecycle, at every scheduled update: when a full paper of an item appears, add or update its card as usual, then set the item's `st` to "Published",
+  `card_new` to true and `card` to the new card; remove items 24 months after the meeting if no paper has appeared, and drop "Published" items at the next
+  meeting pass after their card is live. Remove a meeting's heading when it has no items left. Keep `simul` only for the newest meeting.
+- After editing: run the installer on each changed page, then publish as in section 4 (republish to the artifact, `tools/to_weebly.py`, copy to
+  `source/`, `topics.json`, `build_index.js`). A news item only for a meeting whose items include a phase 3 result.
+- Tell Andres: the shortlist per topic with links, the simultaneous publications, and anything left out with the reason ("Worth a look (not added)").
