@@ -1,5 +1,5 @@
 {
- "checked": "December 1, 2026",
+ "checked": "January 1, 2027",
  "note": "Prognostic and predictive markers, including biomarkers, imaging and clinical factors, not yet validated for clinical decisions. Selected from peer-reviewed papers that test the marker in more than one cohort or bring a clearly new approach; single-cohort correlations are not listed.",
  "scope": "This list is shared by the three myeloma topics.",
  "items": [
@@ -56,8 +56,8 @@
    ],
    "cites": {
     "pmid": "41514053",
-    "total": 22,
-    "recent": 21
+    "total": 29,
+    "recent": 29
    }
   },
   {
@@ -90,8 +90,8 @@
    ],
    "cites": {
     "pmid": "39293025",
-    "total": 12,
-    "recent": 12
+    "total": 13,
+    "recent": 13
    }
   },
   {
@@ -116,8 +116,8 @@
    ],
    "cites": {
     "pmid": "38194610",
-    "total": 95,
-    "recent": 78
+    "total": 107,
+    "recent": 91
    }
   },
   {
@@ -142,8 +142,8 @@
    ],
    "cites": {
     "pmid": "32442065",
-    "total": 133,
-    "recent": 36
+    "total": 134,
+    "recent": 40
    }
   },
   {
@@ -220,8 +220,8 @@
    ],
    "cites": {
     "pmid": "39321344",
-    "total": 47,
-    "recent": 47
+    "total": 55,
+    "recent": 55
    }
   },
   {
@@ -246,8 +246,8 @@
    ],
    "cites": {
     "pmid": "37653344",
-    "total": 246,
-    "recent": 169
+    "total": 266,
+    "recent": 193
    }
   },
   {
@@ -272,8 +272,8 @@
    ],
    "cites": {
     "pmid": "43024836",
-    "total": 0,
-    "recent": 0
+    "total": 1,
+    "recent": 1
    }
   }
  ],

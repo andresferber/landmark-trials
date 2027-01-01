@@ -225,7 +225,7 @@ for page in sys.argv[2:]:
         assert ROW_ANCHOR in h, page + ": card template anchor not found"
         h = h.replace(ROW_ANCHOR, ROW_NEW, 1)
     i = h.index("\nrender();\n") + len("\nrender();\n"); h = h[:i] + JS_LISTCLICK + h[i:]
-    if SHOW_NEW not in h:
+    if SHOW_NEW not in h and 'ppanel.hidden = which !== "prog"' not in h:  # the meetings installer may sit between the two lines
         assert SHOW_OLD in h, page + ": show() anchor not found"
         h = h.replace(SHOW_OLD, SHOW_NEW, 1)
     assert TAB_ANCHOR in h, page + ": tab click anchor not found"
