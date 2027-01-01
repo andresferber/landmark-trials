@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2027-01-01",
+   "key": "rrmm",
+   "slug": "magnetismm-32-landgren",
+   "text": "Relapsed myeloma: three new trials (MagnetisMM-32 elranatamab, CERVINO etentamig, iMMagine-1 anitocabtagene autoleucel), the EXCALIBER-RRMM PFS analysis (median 42.1 vs 19.7 months), and December 2026 US approvals of teclistamab alone, talquetamab-daratumumab and anito-cel."
+  },
+  {
    "date": "2026-12-21",
    "key": "rrmm",
    "text": "New \"From the meetings\" tab on the three myeloma topics: selected ASH 2026 abstracts (MonumenTAL-6, MagnetisMM-5, PERSEUS and AQUILA overall survival), labelled as not yet peer-reviewed."
@@ -27,11 +33,6 @@
    "date": "2026-11-15",
    "key": "al",
    "text": "New topic: AL amyloidosis, in the myeloma group: 48 studies on how to prove the amyloid is AL and not ATTR or a hereditary type, cardiac staging and response criteria, first-line therapy and transplantation, relapsed disease and fibril-directed antibodies, with a Perspective, a Prognosis tab, trials to watch and new drugs to watch."
-  },
-  {
-   "date": "2026-11-14",
-   "key": "mzl",
-   "text": "New disease: marginal zone lymphomas, with gastric MALT, non-gastric MALT, nodal and splenic disease kept apart and the trials that enrolled several subtypes grouped separately: 65 studies on antibiotics and antivirals, radiotherapy, rituximab and chemoimmunotherapy, BTK inhibitors, lenalidomide, PI3K inhibitors and CAR T cells, with trials to watch and new drugs to watch."
   }
  ]
 }

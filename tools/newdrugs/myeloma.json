@@ -1,5 +1,5 @@
 {
- "checked": "December 1, 2026",
+ "checked": "January 1, 2027",
  "note": "Agents with a new mechanism, target or modality that are not yet approved for myeloma, selected from peer-reviewed early-phase trials and major meetings. Early response rates often fall with more patients and longer follow-up; meeting data are not peer-reviewed.",
  "items": [
   {
@@ -99,27 +99,6 @@
    ]
   },
   {
-   "n": "Anitocabtagene autoleucel (anito-cel)",
-   "mod": "Autologous CAR-T (new binder)",
-   "tgt": "BCMA (synthetic D-domain binder)",
-   "ev": "Peer-reviewed phase 1",
-   "pub": "N Engl J Med 2026",
-   "why": "A synthetic binder with a faster off-rate, designed to keep efficacy while lowering cytokine release and neurotoxicity.",
-   "data": "38 patients after ≥3 lines: ORR 100%, complete response 79%. Median PFS 30.2 months; 36-month overall survival 65% (median follow-up 38.1 months).",
-   "safety": "At the recommended dose, cytokine release syndrome 94%, all grade 1–2; ICANS 16% grade 1–2 and 1 grade 3; no delayed neurotoxicity.",
-   "next": "Phase 3 iMMagine-3 vs standard regimens (active, not recruiting). A US biologics license application is under FDA review, with a reported target action date of December 23, 2026 (verify).",
-   "src": [
-    [
-     "Frigault MJ, N Engl J Med 2026",
-     "https://pubmed.ncbi.nlm.nih.gov/42777241/"
-    ],
-    [
-     "NCT06413498",
-     "https://clinicaltrials.gov/study/NCT06413498"
-    ]
-   ]
-  },
-  {
    "n": "Arlocabtagene autoleucel (arlo-cel)",
    "mod": "Autologous CAR-T",
    "tgt": "GPRC5D",
@@ -189,38 +168,37 @@
      "https://clinicaltrials.gov/study/NCT05020444"
     ]
    ]
-  },
-  {
-   "n": "Etentamig",
-   "mod": "Bispecific antibody",
-   "tgt": "BCMA × CD3 (low-affinity CD3 arm, bivalent BCMA binding)",
-   "ev": "Peer-reviewed phase 1 (pooled)",
-   "pub": "Blood 2026",
-   "why": "Not a new target, but a different design: a low-affinity CD3 arm intended to reduce CRS and infections, and monthly dosing after a single step-up dose.",
-   "data": "146 triple-class-exposed patients (median 4 prior lines), 60 mg every 4 weeks or 40 mg every 3 weeks: ORR 66%, ≥VGPR 54%; median DOR and PFS not reached at 13 months' median follow-up.",
-   "safety": "Grade 3–4 neutropenia 38% and infection 23%. Phase 1b with one step-up dose and modified dexamethasone premedication (23 patients): CRS 30% (grade 1 26%, grade 2 4%).",
-   "next": "Phase 3 CERVINO vs standard therapy (NCT06158841, active, not recruiting); a US biologics license application was reported in October 2026 (verify).",
-   "src": [
-    [
-     "Baljevic M, Blood 2026",
-     "https://pubmed.ncbi.nlm.nih.gov/43038173/"
-    ],
-    [
-     "NCT03933735",
-     "https://clinicaltrials.gov/study/NCT03933735"
-    ],
-    [
-     "NCT05650632",
-     "https://clinicaltrials.gov/study/NCT05650632"
-    ],
-    [
-     "NCT06158841",
-     "https://clinicaltrials.gov/study/NCT06158841"
-    ]
-   ]
   }
  ],
  "grad": [
+  {
+   "n": "Anitocabtagene autoleucel (anito-cel)",
+   "txt": "Registrational phase 2 iMMagine-1 (N Engl J Med 2026): 117 patients after ≥3 lines, ORR 96%, complete or stringent complete response 76%; CRS 85% with one grade ≥3 event, ICANS 8%, no delayed neurotoxicity reported. FDA accelerated approval December 21, 2026. Now on the landmark list; phase 3 iMMagine-3 continues.",
+   "src": [
+    [
+     "Freeman CL, N Engl J Med 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43183165/"
+    ],
+    [
+     "Frigault MJ, N Engl J Med 2026 (phase 1)",
+     "https://pubmed.ncbi.nlm.nih.gov/42777241/"
+    ]
+   ]
+  },
+  {
+   "n": "Etentamig (BCMA×CD3 bispecific antibody)",
+   "txt": "Phase 3 CERVINO (Lancet 2026): etentamig every 4 weeks vs Kd, SVd or EPd in triple-class-exposed disease, ORR 74% vs 46%, median PFS not reached vs 6.2 months (HR 0.40); grade 3–4 infections 28% vs 19%. Now on the landmark list.",
+   "src": [
+    [
+     "Kumar S, Lancet 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43172233/"
+    ],
+    [
+     "Baljevic M, Blood 2026 (phase 1)",
+     "https://pubmed.ncbi.nlm.nih.gov/43038173/"
+    ]
+   ]
+  },
   {
    "n": "Mezigdomide (cereblon E3 ligase modulator)",
    "txt": "Phase 3 SUCCESSOR-2 (Lancet 2026): mezigdomide-carfilzomib-dexamethasone vs carfilzomib-dexamethasone, median PFS 18.0 vs 8.3 months (HR 0.48); grade 3–4 neutropenia 61% vs 9%. Now on the landmark list.",
@@ -233,11 +211,15 @@
   },
   {
    "n": "Iberdomide (cereblon E3 ligase modulator)",
-   "txt": "Phase 3 EXCALIBER-RRMM (Lancet Oncol 2026): iberdomide-daratumumab-dexamethasone vs daratumumab-bortezomib-dexamethasone, MRD-negative complete response 41% vs 21%; PFS not yet reported. Now on the landmark list.",
+   "txt": "Phase 3 EXCALIBER-RRMM (Lancet Oncol 2026; PFS analysis Lancet 2026): iberdomide-daratumumab-dexamethasone vs daratumumab-bortezomib-dexamethasone, MRD-negative complete response 41% vs 21%; median PFS 42.1 vs 19.7 months (HR 0.49). Now on the landmark list.",
    "src": [
     [
      "Lonial S, Lancet Oncol 2026",
      "https://pubmed.ncbi.nlm.nih.gov/42790445/"
+    ],
+    [
+     "Dimopoulos MA, Lancet 2026",
+     "https://pubmed.ncbi.nlm.nih.gov/43179928/"
     ]
    ]
   }
